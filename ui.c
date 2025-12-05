@@ -176,7 +176,7 @@ void displayMenu() {
     printf("\n");
     
     printf("+------------------------------------------------------------------------------+\n");
-    printf("| 1. Input Processes                                                          |\n");
+    printf("| 1. Input Processes  Tanmay                                                        |\n");
     printf("| 2. First Come First Serve (FCFS)                                            |\n");
     printf("| 3. Shortest Job First (SJF)                                                 |\n");
     printf("| 4. Round Robin                                                              |\n");
